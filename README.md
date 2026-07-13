@@ -10,4 +10,4 @@ Some projects I have uploaded on here are:
 - A Language Independent Approach for-Tracking Source Code Lines Group Project (Complete): Java
 - Localhost Multi-Client Chatting App (Complete): Python
 - Godot LLM integration research project (ongoing, experimental): Godot, GDScript
-- Wanderhollow (ongoing): This project is vibe coded with Claude, HTML, CSS, JavaScript
+- Lucid Dreams of Roguelike (ongoing): This project is vibe coded with Claude, HTML, CSS, JavaScript
