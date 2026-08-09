@@ -9,6 +9,5 @@ Some projects I have uploaded on here are:
 - An online game store (Completed): HTML, PHP, CSS, JavaScript 
 - A Language Independent Approach for-Tracking Source Code Lines Group Project (Complete): Java
 - Localhost Multi-Client Chatting App (Complete): Python
-- Godot LLM integration research project (ongoing, experimental): Godot, GDScript
 - Online To ASCII Converter (Complete): HTML, JavaScript
 - Lucid Dreams of Roguelike (ongoing): This project is vibe coded with Claude, HTML, CSS, JavaScript
